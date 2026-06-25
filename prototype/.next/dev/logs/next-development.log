@@ -1,0 +1,1 @@
+{"timestamp":"00:31:42.947","source":"Server","level":"WARN","message":"⚠ \"Failed to reload dynamic routes:\" Error: ENOENT: no such file or directory, open 'C:\\Users\\Emmanuel Oshike\\Documents\\VibeCoding\\KlinOnChain_EduNex\\prototype\\.next\\dev\\types\\validator.ts'"}
