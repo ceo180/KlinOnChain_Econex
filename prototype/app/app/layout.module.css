@@ -1,0 +1,23 @@
+.phoneBezel {
+  max-width: 420px;
+  margin: 40px auto;
+  height: 800px;
+  background-color: var(--color-bg-root);
+  border: 12px solid #e2e8f0;
+  border-radius: 48px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+.mainContent {
+  height: 100%;
+  overflow-y: auto;
+  padding-bottom: 80px;
+  scrollbar-width: none;
+  background-color: var(--color-bg-subtle);
+}
+
+.mainContent::-webkit-scrollbar {
+  display: none;
+}

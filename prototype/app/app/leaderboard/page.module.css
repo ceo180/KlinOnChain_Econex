@@ -1,0 +1,109 @@
+.container {
+  padding: 24px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  border-radius: var(--radius-xl);
+  padding: 32px 24px;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-glow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.headerIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  font-weight: 600;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+}
+
+.topRow {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  backdrop-filter: blur(16px);
+}
+
+.rankBadge {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  margin-right: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.topRow:nth-child(1) .rankBadge { background: linear-gradient(135deg, #fcd34d, #f59e0b); color: #0f172a; border: none; box-shadow: 0 0 15px rgba(245, 158, 11, 0.4); } /* Gold */
+.topRow:nth-child(2) .rankBadge { background: linear-gradient(135deg, #e2e8f0, #94a3b8); color: #0f172a; border: none; box-shadow: 0 0 15px rgba(148, 163, 184, 0.4); } /* Silver */
+.topRow:nth-child(3) .rankBadge { background: linear-gradient(135deg, #fdba74, #b45309); color: #0f172a; border: none; box-shadow: 0 0 15px rgba(180, 83, 9, 0.4); } /* Bronze */
+
+.details {
+  flex: 1;
+}
+
+.neighborhood {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 4px;
+}
+
+.tons {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.trend {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+}
